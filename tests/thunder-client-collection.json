@@ -1,0 +1,191 @@
+{
+  "info": {
+    "name": "Biblioteca CloudTech",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080"
+    }
+  ],
+  "item": [
+    {
+      "name": "1 GET Página inicial",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": []
+        }
+      }
+    },
+    {
+      "name": "2 GET Listar livros",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/livros",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "livros"
+          ]
+        }
+      }
+    },
+    {
+      "name": "3 POST Cadastrar livro",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/livros/cadastrar",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "livros",
+            "cadastrar"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"titulo\": \"Banco de Dados para Iniciantes\",\n  \"autor\": \"Maria Souza\",\n  \"editora\": \"EduTech\",\n  \"ano\": 2023,\n  \"categoria\": \"Informática\",\n  \"status\": \"Disponível\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "4 GET Livro por ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/livros/4",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "livros",
+            "4"
+          ]
+        }
+      }
+    },
+    {
+      "name": "5 PUT Alterar livro",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/livros/alterar/4",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "livros",
+            "alterar",
+            "4"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"titulo\": \"Banco de Dados Essencial\",\n  \"autor\": \"Maria Souza\",\n  \"editora\": \"EduTech\",\n  \"ano\": 2024,\n  \"categoria\": \"Banco de Dados\",\n  \"status\": \"Emprestado\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "6 GET ID inexistente (404)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/livros/9999",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "livros",
+            "9999"
+          ]
+        }
+      }
+    },
+    {
+      "name": "7 GET Documentação",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/documentacao",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "documentacao"
+          ]
+        }
+      }
+    },
+    {
+      "name": "8 DELETE Excluir livro",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/livros/excluir/4",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "livros",
+            "excluir",
+            "4"
+          ]
+        }
+      }
+    },
+    {
+      "name": "9 GET Status",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/status",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "status"
+          ]
+        }
+      }
+    }
+  ]
+}
